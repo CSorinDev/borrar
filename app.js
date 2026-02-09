@@ -15,7 +15,7 @@ var animals = {
     "uno" : "1",
     "perro" : "ladra",
     "gato" : "maulla",
-    "cabra": "bee4"
+    "cabra": "bee3"
 }
 
 function getAnimal() {
